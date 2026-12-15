@@ -1,0 +1,61 @@
+name: Publish verified model
+on:
+  workflow_dispatch:
+    inputs:
+      download_url:
+        description: Short-lived source download URL for model 839
+        required: true
+        type: string
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify SHA-256 and publish release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node --input-type=module <<'NODE'
+          import {readFileSync} from 'node:fs';
+          import {createHash} from 'node:crypto';
+          const expectedSha='f43891c74f64276df5549a84acbe34dddfc291fa8825c4b25cf177a07adf03f0';
+          const expectedBytes=10477949;
+          const ownerRepo='bbyg2200-tech/X-NOVA';
+          const releaseId=483769739;
+          const tag='xnova-models-2026-12-15';
+          const assetName='mossy-839-'+expectedSha+'.onnx';
+          async function main(){
+            const event=JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH,'utf8'));
+            const source=new URL(event.inputs.download_url);
+            console.log('::add-mask::'+source.href);
+            if(source.origin!=='https://mossymodels.com'||source.pathname!=='/api/models/839/download/'||!source.searchParams.has('dl')||source.username||source.password)throw Error('INVALID_SOURCE');
+            const response=await fetch(source,{signal:AbortSignal.timeout(120000)});
+            if(!response.ok)throw Error('SOURCE_HTTP_'+response.status);
+            const chunks=[];let size=0;const hash=createHash('sha256');
+            for await(const chunk of response.body){
+              size+=chunk.length;if(size>expectedBytes)throw Error('SOURCE_SIZE_MISMATCH');
+              hash.update(chunk);chunks.push(chunk);
+            }
+            if(size!==expectedBytes||hash.digest('hex')!==expectedSha)throw Error('SOURCE_CHECKSUM_MISMATCH');
+            const body=Buffer.concat(chunks);
+            const headers={'Authorization':'Bearer '+process.env.GH_TOKEN,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
+            const api='https://api.github.com/repos/'+ownerRepo+'/releases/'+releaseId;
+            const info=await fetch(api,{headers});if(!info.ok)throw Error('RELEASE_HTTP_'+info.status);
+            const release=await info.json();if(release.tag_name!==tag)throw Error('RELEASE_TAG_MISMATCH');
+            const existing=release.assets.find(a=>a.name===assetName);
+            if(existing){
+              if(existing.size!==expectedBytes||existing.digest!=='sha256:'+expectedSha)throw Error('EXISTING_ASSET_MISMATCH');
+            }else{
+              const upload=await fetch('https://uploads.github.com/repos/'+ownerRepo+'/releases/'+releaseId+'/assets?name='+encodeURIComponent(assetName),
+                {method:'POST',headers:{...headers,'Content-Type':'application/octet-stream'},body});
+              if(!upload.ok)throw Error('UPLOAD_HTTP_'+upload.status);
+              const asset=await upload.json();if(asset.size!==expectedBytes)throw Error('UPLOAD_SIZE_MISMATCH');
+            }
+            const published=await fetch(api,{method:'PATCH',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({draft:false,prerelease:true,make_latest:'false'})});
+            if(!published.ok)throw Error('PUBLISH_HTTP_'+published.status);
+            console.log('Published verified model 839: '+size+' bytes, SHA-256 verified.');
+          }
+          main().catch(error=>{const safe=String(error.message||'').match(/^[A-Z_]+(?:_[0-9]+)?$/);console.error(safe?safe[0]:'PUBLISH_FAILED');process.exitCode=1;});
+          NODE
