@@ -371,6 +371,29 @@
     },
     {
       "schemaVersion": 1,
+      "modelId": 230,
+      "title": "BattleBitv1",
+      "author": "MossyModels",
+      "game": {
+        "id": 43,
+        "name": "Battle Bit",
+        "slug": "battle-bit"
+      },
+      "format": "ONNX",
+      "resolution": "640x640",
+      "description": "Imported model for Battle Bit",
+      "preview_image": "https://mossymodels.com/media/game_icons/capsule_616x353.jpg",
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 17,
+      "sourceUrl": "https://mossymodels.com/model/230",
+      "bytes": 12238123,
+      "sha256": "af6d5ecb14ff1df6a3485ecd7a7e3d5af68d768c32784220f412a240eb991460",
+      "downloadUrl": "https://github.com/bbyg2200-tech/X-NOVA/releases/download/xnova-models-2026-12-15/mossy-230-af6d5ecb14ff1df6a3485ecd7a7e3d5af68d768c32784220f412a240eb991460.onnx",
+      "published": true
+    },
+    {
+      "schemaVersion": 1,
       "modelId": 231,
       "title": "BattleField",
       "author": "MossyModels",
@@ -1130,6 +1153,29 @@
     },
     {
       "schemaVersion": 1,
+      "modelId": 397,
+      "title": "RUST500",
+      "author": "MossyModels",
+      "game": {
+        "id": 25,
+        "name": "Rust",
+        "slug": "rust"
+      },
+      "format": "ONNX",
+      "resolution": "640x640",
+      "description": "Imported model for Rust",
+      "preview_image": "https://mossymodels.com/media/game_icons/Rust_TuzX3hy.jpg",
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 20,
+      "sourceUrl": "https://mossymodels.com/model/397",
+      "bytes": 12238184,
+      "sha256": "5f925c58d1cb5df1f9d1bed6d08d58feae1c2b2a131e13c75bef571de8265b24",
+      "downloadUrl": "https://github.com/bbyg2200-tech/X-NOVA/releases/download/xnova-models-2026-12-15/mossy-397-5f925c58d1cb5df1f9d1bed6d08d58feae1c2b2a131e13c75bef571de8265b24.onnx",
+      "published": true
+    },
+    {
+      "schemaVersion": 1,
       "modelId": 398,
       "title": "RustV8 Harlan",
       "author": "MossyModels",
@@ -1498,6 +1544,29 @@
     },
     {
       "schemaVersion": 1,
+      "modelId": 487,
+      "title": "xdefiant.v1",
+      "author": "MossyModels",
+      "game": {
+        "id": 68,
+        "name": "XDefiant",
+        "slug": "xdefiant"
+      },
+      "format": "ONNX",
+      "resolution": "640x640",
+      "description": "Imported model for XDefiant",
+      "preview_image": "",
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 4,
+      "sourceUrl": "https://mossymodels.com/model/487",
+      "bytes": 12238173,
+      "sha256": "e3b3b6a335bd60a6994701c0f3e45209a39f82c2240d74d14b7ea9e31ec8ee9a",
+      "downloadUrl": "https://github.com/bbyg2200-tech/X-NOVA/releases/download/xnova-models-2026-12-15/mossy-487-e3b3b6a335bd60a6994701c0f3e45209a39f82c2240d74d14b7ea9e31ec8ee9a.onnx",
+      "published": true
+    },
+    {
+      "schemaVersion": 1,
       "modelId": 488,
       "title": "XDefiant20k",
       "author": "MossyModels",
@@ -1609,6 +1678,29 @@
       "bytes": 10583500,
       "sha256": "3429c2bd6e96a19596792b22bf148da21d6c48f1f5414ae893e916af1f8a578d",
       "downloadUrl": "https://github.com/bbyg2200-tech/X-NOVA/releases/download/xnova-models-2026-12-15/mossy-595-3429c2bd6e96a19596792b22bf148da21d6c48f1f5414ae893e916af1f8a578d.onnx",
+      "published": true
+    },
+    {
+      "schemaVersion": 1,
+      "modelId": 596,
+      "title": "Finals15k_v1",
+      "author": "MossyModels",
+      "game": {
+        "id": 28,
+        "name": "The Finals",
+        "slug": "the-finals"
+      },
+      "format": "ONNX",
+      "resolution": "640x640",
+      "description": "Imported model for The Finals",
+      "preview_image": "https://mossymodels.com/media/game_icons/The_Finals.jpg",
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 16,
+      "sourceUrl": "https://mossymodels.com/model/596",
+      "bytes": 10583500,
+      "sha256": "b7990e4352a324b66faea8abd968d5f485b68858b60683dbe44bfe3e8c37260f",
+      "downloadUrl": "https://github.com/bbyg2200-tech/X-NOVA/releases/download/xnova-models-2026-12-15/mossy-596-b7990e4352a324b66faea8abd968d5f485b68858b60683dbe44bfe3e8c37260f.onnx",
       "published": true
     },
     {
@@ -1751,6 +1843,29 @@
     },
     {
       "schemaVersion": 1,
+      "modelId": 607,
+      "title": "TF2-by-GoodKnight",
+      "author": "MossyModels",
+      "game": {
+        "id": 26,
+        "name": "Team Fortress 2",
+        "slug": "team-fortress-2"
+      },
+      "format": "ONNX",
+      "resolution": "640x640",
+      "description": "Imported model for Team Fortress 2",
+      "preview_image": "https://mossymodels.com/media/game_icons/Team_Fortress_2.jpg",
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 14,
+      "sourceUrl": "https://mossymodels.com/model/607",
+      "bytes": 12251042,
+      "sha256": "0816a2e986c977a6749c55647d303ed479387320128e36f6f0ebad17571c49d0",
+      "downloadUrl": "https://github.com/bbyg2200-tech/X-NOVA/releases/download/xnova-models-2026-12-15/mossy-607-0816a2e986c977a6749c55647d303ed479387320128e36f6f0ebad17571c49d0.onnx",
+      "published": true
+    },
+    {
+      "schemaVersion": 1,
       "modelId": 608,
       "title": "TF2_6K-by-GK",
       "author": "MossyModels",
@@ -1770,6 +1885,29 @@
       "bytes": 12265614,
       "sha256": "38cdf4d39b38985ad4e4ab5509138eb01230265d4eb29c895656364d4a465406",
       "downloadUrl": "https://github.com/bbyg2200-tech/X-NOVA/releases/download/xnova-models-2026-12-15/mossy-608-38cdf4d39b38985ad4e4ab5509138eb01230265d4eb29c895656364d4a465406.onnx",
+      "published": true
+    },
+    {
+      "schemaVersion": 1,
+      "modelId": 609,
+      "title": "RustModel_by_Dolf",
+      "author": "MossyModels",
+      "game": {
+        "id": 25,
+        "name": "Rust",
+        "slug": "rust"
+      },
+      "format": "ONNX",
+      "resolution": "640x640",
+      "description": "Imported model for Rust",
+      "preview_image": "https://mossymodels.com/media/game_icons/Rust_TuzX3hy.jpg",
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 20,
+      "sourceUrl": "https://mossymodels.com/model/609",
+      "bytes": 12238108,
+      "sha256": "056e2121f4899cdcb02ec5edd2d0f2a8ff1793138992a74f37d1bf05a23cf550",
+      "downloadUrl": "https://github.com/bbyg2200-tech/X-NOVA/releases/download/xnova-models-2026-12-15/mossy-609-056e2121f4899cdcb02ec5edd2d0f2a8ff1793138992a74f37d1bf05a23cf550.onnx",
       "published": true
     },
     {
@@ -2069,6 +2207,29 @@
       "bytes": 10604502,
       "sha256": "757a870527ab7233dac229a953015b33ba47bd26ea09b3a081d6a5bd6a8594c9",
       "downloadUrl": "https://github.com/bbyg2200-tech/X-NOVA/releases/download/xnova-models-2026-12-15/mossy-757-757a870527ab7233dac229a953015b33ba47bd26ea09b3a081d6a5bd6a8594c9.onnx",
+      "published": true
+    },
+    {
+      "schemaVersion": 1,
+      "modelId": 759,
+      "title": "the finals 20k",
+      "author": "admin",
+      "game": {
+        "id": 28,
+        "name": "The Finals",
+        "slug": "the-finals"
+      },
+      "format": "ONNX",
+      "resolution": "640x640",
+      "description": "",
+      "preview_image": "https://mossymodels.com/media/game_icons/The_Finals.jpg",
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 18,
+      "sourceUrl": "https://mossymodels.com/model/759",
+      "bytes": 12238108,
+      "sha256": "ddbbdb6e30b5c27a6455fdd1de40265910ffb4d082a851fccedb278b1c9a5e29",
+      "downloadUrl": "https://github.com/bbyg2200-tech/X-NOVA/releases/download/xnova-models-2026-12-15/mossy-759-ddbbdb6e30b5c27a6455fdd1de40265910ffb4d082a851fccedb278b1c9a5e29.onnx",
       "published": true
     },
     {
@@ -2920,6 +3081,52 @@
       "bytes": 10440215,
       "sha256": "9618a813dda555eb4845daa4b7a80138d684d46c83610ac6ef6a9d8a790a08d4",
       "downloadUrl": "https://github.com/bbyg2200-tech/X-NOVA/releases/download/xnova-models-2026-12-15/mossy-882-9618a813dda555eb4845daa4b7a80138d684d46c83610ac6ef6a9d8a790a08d4.onnx",
+      "published": true
+    },
+    {
+      "schemaVersion": 1,
+      "modelId": 885,
+      "title": "ابؤلبؤء",
+      "author": "weadwr",
+      "game": {
+        "id": 41,
+        "name": "Aimlabs",
+        "slug": "aimlabs"
+      },
+      "format": "ONNX",
+      "resolution": "320x320",
+      "description": "",
+      "preview_image": "https://mossymodels.com/media/game_icons/EGS_Aimlabs_StateSpaceLabsInc_S1_2560x1440-822f084347a4e7190a312dd54b77f015.jpg",
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 4,
+      "sourceUrl": "https://mossymodels.com/model/885",
+      "bytes": 12139166,
+      "sha256": "d24b2ffcb5a085174e0b34f6a3ae14707de0fc3a7e99b3164be6180fd3984159",
+      "downloadUrl": "https://github.com/bbyg2200-tech/X-NOVA/releases/download/xnova-models-2026-12-15/mossy-885-d24b2ffcb5a085174e0b34f6a3ae14707de0fc3a7e99b3164be6180fd3984159.onnx",
+      "published": true
+    },
+    {
+      "schemaVersion": 1,
+      "modelId": 886,
+      "title": "ننةةهت",
+      "author": "weadwr",
+      "game": {
+        "id": 41,
+        "name": "Aimlabs",
+        "slug": "aimlabs"
+      },
+      "format": "ONNX",
+      "resolution": "320x320",
+      "description": "",
+      "preview_image": "https://mossymodels.com/media/game_icons/EGS_Aimlabs_StateSpaceLabsInc_S1_2560x1440-822f084347a4e7190a312dd54b77f015.jpg",
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 12,
+      "sourceUrl": "https://mossymodels.com/model/886",
+      "bytes": 12139166,
+      "sha256": "d24b2ffcb5a085174e0b34f6a3ae14707de0fc3a7e99b3164be6180fd3984159",
+      "downloadUrl": "https://github.com/bbyg2200-tech/X-NOVA/releases/download/xnova-models-2026-12-15/mossy-886-d24b2ffcb5a085174e0b34f6a3ae14707de0fc3a7e99b3164be6180fd3984159.onnx",
       "published": true
     },
     {
